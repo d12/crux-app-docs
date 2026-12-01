@@ -22,8 +22,8 @@ This command starts a local development server and opens up a browser window. Mo
 
 ### Deployment
 
-This repo is automatically deployed when main is pushed.
+This repo is a mirror: the docs are maintained alongside the Crux app and copied here automatically, and every push to main deploys the site.
 
 ### Contribution
 
-Contributions are welcome! To contribute, please fork the repository and create a pull request with your changes.
+Contributions are welcome! To contribute, please fork the repository and create a pull request with your changes. Pull requests aren't merged here directly: we copy accepted changes into the upstream source and close the pull request, and they appear here with the next sync.

@@ -1,5 +1,8 @@
 name: Deploy to GitHub Pages
 
+# Mirrored from upstream like the rest of this repo (crux-app: docs-site/.github/workflows/);
+# edits made here are overwritten by the next sync.
+
 on:
   push:
     branches:

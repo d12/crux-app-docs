@@ -154,7 +154,7 @@ end
 
 
 # Load JSON
-json_file = File.read(File.join(File.dirname(__FILE__), '../../climbing-app/public_api_documentation.json'))
+json_file = File.read(File.join(File.dirname(__FILE__), '../../public_api_documentation.json'))
 docs_json_data = JSON.parse(json_file)
 
 # Load and update markdown file
