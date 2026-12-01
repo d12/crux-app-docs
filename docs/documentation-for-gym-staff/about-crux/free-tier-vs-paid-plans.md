@@ -7,7 +7,7 @@ sidebar_position: 2
 Crux offers commercial gyms a **free tier** and **two paid plans**:
 - **Free tier** – A limited version of Crux that climbers can use without the gym's involvement.
 - **Standard** – The complete Crux experience for your climbers and staff, with unlimited walls.
-- **Pro** – Everything in Standard, plus staff roles, official gym-set climbs, competitions, hold heatmaps, and the Crux API and webhooks.
+- **Pro** – Everything in Standard, plus staff roles, official gym-set climbs, competitions, competitive teams, hold heatmaps, and the Crux API and webhooks.
 
 Both paid plans are priced **per gym**, with **unlimited walls, climbers and climbs**. Every new gym starts with a **free 14-day trial of Pro**, no card needed. See [Billing and Pricing](/docs/documentation-for-gym-staff/about-crux/billing-and-pricing.md) for prices.
 
@@ -45,9 +45,12 @@ Below is a comparison of what each plan offers:
 | Staff roles | Admin and staff | Admins only | Admin, staff and setter |
 | [Post official gym-set climbs](/docs/documentation-for-gym-staff/about-crux/optional-feature-gym-set-climbs.md) | ❌ | ❌ | ✅ |
 | [Run competitions](/docs/documentation-for-gym-staff/competitions/running-a-competition.md) | ❌ | ❌ | ✅ |
+| [Run competitive teams](https://www.cruxapp.ca/en/teams): calendar, team news, parent messages, training assignments, mock comps and dues | ❌ | ❌ | ✅ |
 | [Crux API and gym webhooks](/docs/documentation-for-gym-staff/managing-your-gym-on-crux/webhooks-api-and-led-boards.md) | ❌ | ❌ | ✅ |
 
 Standard and Pro also come with [gym analytics](/docs/documentation-for-gym-staff/managing-your-gym-on-crux/gym-analytics.md), [posters and social media images](/docs/documentation-for-gym-staff/managing-your-gym-on-crux/posters-and-social-media.md) for your gym, [imports from Stōkt and Retroflash](/docs/documentation-for-gym-staff/managing-your-gym-on-crux/importing-from-another-app.md), and control over how climbs look in your gym.
+
+**Competitive teams** is included in Pro at no extra cost to the gym, and athletes, parents and coaches use the app free. Collecting team dues online carries a small additional fee per payment. We set each team up with you: [get in touch](https://www.cruxapp.ca/en/teams#get-in-touch) and we'll switch it on for your gym.
 
 ---
 
