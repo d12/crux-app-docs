@@ -75,7 +75,7 @@ This document is a reference for the Crux API. It contains information about the
 
 ### `GET /api/v1/climb_lists/:id`
 
-> Returns details for a specific climb list. Must be public or owned by the user.
+> Returns details for a specific climb list. Must be public or owned by the user: any other list answers 404, as one that does not exist.
 > 
 > #### Parameters:
 > 
@@ -224,13 +224,17 @@ This document is a reference for the Crux API. It contains information about the
 
 ### `POST /api/v1/climbs/:id/activate`
 
-> Sets a climb as the active climb on its wall. Only one climb can be active per gym, so any other active climb at the gym is deactivated. The climb is deactivated automatically 2 hours after it was activated (activating it again restarts the 2 hours). Triggers the `climb.activated` webhook, and `climb.deactivated` for any climb it replaces and when it times out. Returns the activated climb.
+> Sets a climb as the active climb on its wall. Only one climb can be active per gym, so any other active climb at the gym is deactivated. The climb is deactivated automatically 2 hours after it was activated (activating it again restarts the 2 hours). On a wall with an adjustable angle, the climb is made active at an angle (`angle`), returned as `active_climb_angle`; activating the active climb at another angle switches it, like activating another climb. Triggers the `climb.activated` webhook, and `climb.deactivated` for any climb it replaces (or the climb at its previous angle) and when it times out. Returns the activated climb.
 > 
 > #### Parameters:
 > 
 > ##### `id`
 > 
-> The ID of the climb to set as active. A merged climb's ID acts on the climb it was merged into. This parameter is required.
+> The ID of the climb to set as active. A merged climb's ID acts on the climb it was merged into, at the merged copy's angle unless `angle` is given. This parameter is required.
+> 
+> ##### `angle`
+> 
+> The angle to make the climb active at, in positive degrees past vertical (0 is vertical, 40 is a 40° overhang): one of the climb's wall's `angles`. Only for climbs on walls with an adjustable angle, where it defaults to the climb's set `angle`; an angle the wall doesn't support returns a 422. Ignored for other climbs. This parameter is optional.
 > 
 > #### Authorization:
 > 
@@ -751,6 +755,10 @@ These are the definitions of the objects returned by the API. Some objects have 
 >
 > An ID that uniquely identifies the resource across Crux.
 >
+> #### `active_climb_angle` <span class="object-type">nullable integer</span>
+>
+> When this climb is the active climb on an adjustable wall, the wall angle it was made active at, in positive degrees past vertical (0 is vertical): one of the angles in `grades_by_angle`. Making the active climb active again at another angle changes it, with a `climb.deactivated` and then a `climb.activated` webhook. Null when the climb isn't active, or its wall isn't adjustable.
+>
 > #### `angle` <span class="object-type">nullable integer</span>
 >
 > The wall angle this climb was set (and graded) at, in positive degrees past vertical: 0 is vertical, 40 is a 40° overhang. The climb can be climbed at any of its wall's `angles`; `grades_by_angle` has its grade at each. Only meaningful for climbs on walls with an adjustable angle; null when the climb wasn't set at an angle.
@@ -829,11 +837,11 @@ These are the definitions of the objects returned by the API. Some objects have 
 >
 > #### `setter_id` <span class="object-type">nullable integer</span>
 >
-> User ID of the setter (custom climbs only).
+> User ID of the setter (custom climbs only). Null when the setter is a minor on a team.
 >
 > #### `setter_name` <span class="object-type">nullable string</span>
 >
-> Name of the setter who posted the climb (custom climbs only).
+> Name of the setter who posted the climb (custom climbs only). Null when the setter is a minor on a team, who is never named outside their team.
 >
 > #### `unedited_image_url` <span class="object-type">nullable string</span>
 >

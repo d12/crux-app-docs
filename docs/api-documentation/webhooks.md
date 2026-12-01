@@ -129,7 +129,7 @@ We do not currently have a UI to view details about webhook deliveries. You can 
 
 #### `climb.activated`
 >
->This event is triggered when a climb is made active on a gym wall.
+>This event is triggered when a climb is made active on a gym wall, including when the active climb is made active again (at another angle, on an adjustable wall: `active_climb_angle` in the payload is the new angle).
 >
 >Returns a [WebhookDelivery](/docs/api-documentation/api-reference.md#webhookdelivery) object with a `payload` field of type [Climb (full)](/docs/api-documentation/api-reference.md#climb-full).
 >
@@ -141,7 +141,7 @@ We do not currently have a UI to view details about webhook deliveries. You can 
 >
 #### `climb.deactivated`
 >
->This event is triggered when a climb stops being the active climb on a gym wall: it was deactivated, or another climb was activated in its place.
+>This event is triggered when a climb stops being the active climb on a gym wall: it was deactivated, or another climb was activated in its place. On an adjustable wall, also when the active climb is made active again at another angle (`climb.activated` follows, with the new angle). `active_climb_angle` is null in this payload.
 >
 >Returns a [WebhookDelivery](/docs/api-documentation/api-reference.md#webhookdelivery) object with a `payload` field of type [Climb (full)](/docs/api-documentation/api-reference.md#climb-full).
 >
