@@ -30,7 +30,7 @@ Tap **Create competition** and fill in:
 - **Name**, **start** and **end** time.
 - **How many climbs** it has. They're numbered #1, #2, #3… and you can add or remove climbs later.
 - **Divisions** (optional), like *Open* and *Youth*. Each division gets its own ranking. With no divisions, everyone is ranked together.
-- **Scoring**: pick a starting point and adjust the points. See [Competition Scoring](./competition-scoring.md).
+- **Scoring**: how climbs get their points (the same for every climb, by grade, or by climb number), and any zone, flash bonus or points off for extra attempts. See [Competition Scoring](./competition-scoring.md).
 
 A new competition starts as a **draft** that only staff can see.
 
@@ -40,8 +40,8 @@ A new competition starts as a **draft** that only staff can see.
 
 Open **Climbs** on the competition's page to see every climb and what it's worth. Tap a climb to:
 - Add a **photo**, so climbers can find it on the wall.
-- Give it a **grade** (optional).
-- Change its **points**.
+- Give it a **grade** (optional; when you score by grade, it's worth that grade's points).
+- Give it **its own points**, instead of the competition's scoring.
 
 You can also add a **description** and **rules** under **Edit setup**. Climbers see them on the competition page.
 
@@ -72,7 +72,7 @@ Climbers join from your gym's page, even after it has started, right up to the e
 From the competition's staff page you can:
 - Open the **big-screen leaderboard** on a TV or projector. It refreshes as climbers score and shows the time left.
 - Manage **Competitors**: see who's competing, move someone to another division, or remove someone.
-- Change any climb's **points**. If anyone has already scored, Crux tells you how many scores and places will change before you save.
+- Change the scoring, or any climb's grade or points. If anyone has already scored, Crux tells you how many scores and places will change before you save.
 
 ---
 
