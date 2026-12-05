@@ -75,7 +75,7 @@ const config: Config = {
       items: [
         {
           label: "Crux Website",
-          href: "https://www.cruxapp.ca/",
+          href: "https://www.cruxapp.ca/en",
           position: "right"
         }
       ],
@@ -108,15 +108,15 @@ const config: Config = {
           items: [
             {
               label: 'Crux for Gyms',
-              href: 'https://www.cruxapp.ca/',
+              href: 'https://www.cruxapp.ca/en',
             },
             {
               label: 'Crux for Climbers',
-              href: 'https://www.cruxapp.ca/climbers',
+              href: 'https://www.cruxapp.ca/en/climbers',
             },
             {
               label: 'Crux for Homewalls',
-              href: 'https://www.cruxapp.ca/homewalls',
+              href: 'https://www.cruxapp.ca/en/homewalls',
             },
             {
               label: "Crux vs Stōkt",
@@ -124,7 +124,7 @@ const config: Config = {
             },
             {
               label: "Contact Us",
-              href: "https://www.cruxapp.ca/contact"
+              href: "https://www.cruxapp.ca/en/contact"
             }
           ],
         },
