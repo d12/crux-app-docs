@@ -6,7 +6,7 @@ sidebar_position: 3
 
 ## Who Can Add a Commercial Gym?
 
-Anyone can add a commercial gym to Crux—you don't need to be a gym staff member. When you add a gym, you'll initially be listed as its admin in Crux. If the gym's staff later want to run it on Crux, they can [claim it and start a free trial](/docs/documentation-for-gym-staff/getting-your-gym-started-with-crux.md).
+Anyone can add a commercial gym to Crux—you don't need to be a gym staff member. A gym added by climbers is run by its climbers: anyone signed in can add its walls and post climbs, and nobody can change its details or remove other people's climbs (see [Free Gyms Are Run by Their Climbers](/docs/documentation-for-gym-staff/about-crux/free-tier-vs-paid-plans.md#free-gyms-are-run-by-their-climbers)). If the gym's staff later want to run it on Crux, they can [claim it and start a free trial](/docs/documentation-for-gym-staff/getting-your-gym-started-with-crux.md).
 
 :::info
 Work at the gym? Choose **"I work at a commercial climbing gym"** in the first step instead. You'll start a free 14-day trial of Crux Pro for your gym. See [Getting Your Gym Started with Crux](/docs/documentation-for-gym-staff/getting-your-gym-started-with-crux.md).

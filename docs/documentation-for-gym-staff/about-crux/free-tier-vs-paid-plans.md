@@ -42,7 +42,7 @@ Below is a comparison of what each plan offers:
 | Unlimited spray walls, plus climbs on photos of any wall | ❌ | ✅ | ✅ |
 | Free, unlimited wall resets | ✅ | ✅ | ✅ |
 | Send **push notifications** for sales, announcements, and events | ❌ | ✅ | ✅ |
-| Staff roles | Admin and staff | Admins only | Admin, staff and setter |
+| Staff roles and gym settings | ❌ (run by its climbers) | Admins only | Admin, staff and setter |
 | [Post official gym-set climbs](/docs/documentation-for-gym-staff/about-crux/optional-feature-gym-set-climbs.md) | ❌ | ❌ | ✅ |
 | [Run competitions](/docs/documentation-for-gym-staff/competitions/running-a-competition.md) | ❌ | ❌ | ✅ |
 | [Run competitive teams](https://www.cruxapp.ca/en/teams): calendar, team news, parent messages, training assignments, mock comps and dues | ❌ | ❌ | ✅ |
@@ -63,3 +63,13 @@ Gyms that joined before November 2026 may be on the **Spray wall** or **Whole gy
 ## When a Trial Ends
 
 If a trial ends without the gym choosing a plan, the gym moves to the **free tier**. Nothing is deleted: the two walls with the most climbs stay up, and other walls are hidden until the gym pays.
+
+## Free Gyms Are Run by Their Climbers
+
+A gym on the free tier has no staff on Crux. Its climbers look after it together:
+
+- Anyone signed in can add up to **2 walls**, put up new photos and remove walls that are gone. A removed wall is hidden, not deleted, and anyone can bring it back.
+- Anyone can post climbs, and people can remove only their own.
+- Nobody can change the gym's name, description, location, banner or logo, or remove other people's climbs or comments. Anyone can tap **"Report a problem"** on the gym's page to tell the Crux team about vandalism.
+
+Admins and staff the gym had keep their place but have no extra rights while it's free. To run the gym again, **claim it** from the bottom of its page (which starts a free trial when the gym hasn't had one) or choose a paid plan: its admins' rights come back.

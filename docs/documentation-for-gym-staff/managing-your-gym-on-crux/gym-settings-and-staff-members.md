@@ -68,7 +68,9 @@ What staff can do depends on your plan:
 
 **Standard:** every staff member is an **admin**.
 
-**Older plans and the free tier:** staff can manage climbs and moderate content; tick **"Admin"** to also give them the gym settings.
+**Older plans:** staff can manage climbs and moderate content; tick **"Admin"** to also give them the gym settings.
+
+**Free tier:** the gym is run by its climbers, and its staff have no extra rights until it's claimed with a trial or pays. See [Free Gyms Are Run by Their Climbers](/docs/documentation-for-gym-staff/about-crux/free-tier-vs-paid-plans.md#free-gyms-are-run-by-their-climbers).
 
 <img src="/img/staff-members.png" alt="The staff members section of a gym on the Crux Climbing App." class="screenshot" />
 
