@@ -18,8 +18,10 @@ Need to switch gyms? Tap the **round switch button (⇄)** in the top left of yo
 
 ## Gym Not Listed?
 
-If your gym isn't listed, or you're adding a new home wall, tap **"Add a commercial gym or home wall"** below the Continue button (or **"Add a gym or home wall"** in the Change your gym dialog).
+Crux already lists thousands of climbing gyms, so try another spelling, the gym's chain name or a shorter search first. If your gym still isn't there, tap **"Can't find your gym?"** below the Continue button (or in the Change your gym dialog) and ask us to add it. We'll check it and email you within 24 hours.
+
+Climbing on your own wall? Tap **"Add a home wall"** instead.
 
 For more details, check out these guides:
-- [Adding a new commercial gym](/docs/documentation-for-climbers/getting-started/adding-a-new-commercial-gym.md)
+- [Can't find your gym?](/docs/documentation-for-climbers/getting-started/adding-a-new-commercial-gym.md)
 - [Adding a new homewall](/docs/documentation-for-climbers/getting-started/adding-a-new-homewall.md)

@@ -14,12 +14,13 @@ By default, only you can set climbs on your homewall. You can add other setters,
 
 ## How to Add Your Homewall
 
-1. **Start the process** – Tap **"Add a commercial gym or home wall"** on the gym selection page. (See [Selecting Your Gym](/docs/documentation-for-climbers/getting-started/selecting-your-gym.md) for details.)
-2. **Tell us who you are** – Choose **"I'm a climber"** and tap **"Next"**.
-3. **Enter homewall details** – Provide your homewall's name and (optionally) its location. Select **"Home climbing wall"** as the gym type.
-4. **(Optional) Add a banner image** – This is decorative only and won't affect route setting.
-5. **Choose a grade scale** – Select **V grades**, **Font grades**, or **Custom**.
-6. **Review and confirm** – Double-check the details on **"Review your gym"**, then tap **"Add gym"**. That's it!
+1. **Start the process** – Tap **"Add a home wall"** on the gym selection page. (See [Selecting Your Gym](/docs/documentation-for-climbers/getting-started/selecting-your-gym.md) for details.)
+2. **Enter homewall details** – Provide your wall's name and (optionally) its location.
+3. **(Optional) Add a banner image** – This is decorative only and won't affect route setting.
+4. **Choose a grade scale** – Select **V grades**, **Font grades**, or **Custom**.
+5. **Review and confirm** – Double-check the details on **"Review your gym"**, then tap **"Add gym"**. That's it!
+
+Home walls are the only kind of gym you add yourself. For a climbing gym, see [Can't Find Your Gym?](/docs/documentation-for-climbers/getting-started/adding-a-new-commercial-gym.md)
 
 <img src="/img/creating-a-homewall-gym.png" alt="Adding a home climbing wall to the Crux app" class="screenshot" />
 
