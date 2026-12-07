@@ -19,7 +19,7 @@ Like the name suggests, spray walls are great for your spray walls and boards. I
 ### Important notes
 
 - You can have as many spray walls as you like on **Standard** and **Pro**. On the older **spray wall plan**, the number of spray walls is part of your plan: tap **"Add more spray walls"** on the walls page to add more.
-- Gyms on the **free tier** can have up to **2 walls**. Climbers who climb there regularly can add them and put up new photos when holds change.
+- Gyms on the **free tier** can have up to **2 walls**. Any signed-in climber can add them, put up new photos when holds change, and remove walls that are gone. A removed wall is hidden with its climbs, not deleted, and anyone can bring it back from the gym's **Walls** page.
 
 ## Areas
 
