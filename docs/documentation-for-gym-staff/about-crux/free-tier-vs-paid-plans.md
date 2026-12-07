@@ -45,7 +45,7 @@ Below is a comparison of what each plan offers:
 | Staff roles and gym settings | ❌ (run by its climbers) | Admins only | Admin, staff and setter |
 | [Post official gym-set climbs](/docs/documentation-for-gym-staff/about-crux/optional-feature-gym-set-climbs.md) | ❌ | ❌ | ✅ |
 | [Run competitions](/docs/documentation-for-gym-staff/competitions/running-a-competition.md) | ❌ | ❌ | ✅ |
-| [Run competitive teams](https://www.cruxapp.ca/en/teams): calendar, team news, parent messages, training assignments, mock comps and dues | ❌ | ❌ | ✅ |
+| [Run competitive teams](https://www.cruxapp.ca/en/teams): calendar, team news, messaging with parents always included, training assignments, mock comps and dues | ❌ | ❌ | ✅ |
 | [Crux API and gym webhooks](/docs/documentation-for-gym-staff/managing-your-gym-on-crux/webhooks-api-and-led-boards.md) | ❌ | ❌ | ✅ |
 
 Standard and Pro also come with [gym analytics](/docs/documentation-for-gym-staff/managing-your-gym-on-crux/gym-analytics.md), [posters and social media images](/docs/documentation-for-gym-staff/managing-your-gym-on-crux/posters-and-social-media.md) for your gym, [imports from Stōkt and Retroflash](/docs/documentation-for-gym-staff/managing-your-gym-on-crux/importing-from-another-app.md), and control over how climbs look in your gym.
