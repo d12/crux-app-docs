@@ -15,6 +15,12 @@ All requests must be authenticated via a Bearer token. Please see the [authentic
 
 The Crux API has a rate limit of 600 requests per minute per API key. Please reach out if you require a higher rate limit.
 
+## Which gyms your key can reach
+
+Your API key can reach a gym's data (the gym, its walls, wall photos, holds, climbs and lists) when you're one of the gym's admins, or when you've opened the gym in the Crux app. Gyms you administer are never limited. Of the gyms you've only opened, your key can reach up to 2 in any 24 hours. Other requests get a `403` with an `error` explaining why.
+
+If you're building an integration that works with many gyms (an LED board, for example), please reach out and we can raise these limits for you.
+
 ## Versioning and Breaking Changes
 
 The API is currently in "beta" and has no versioning or breaking change policy. A versioning scheme and breaking change policy will be introduced once the dust settles.
