@@ -5,7 +5,7 @@ sidebar_position: 9
 # Webhooks, the API and LED Boards
 
 :::info
-Gym webhooks and the API's gym features are part of **Crux Pro**.
+Gym webhooks and the API's gym features are part of **Crux Standard** and **Crux Pro**.
 :::
 
 Crux has a public **REST API** and **webhooks**, so you can connect Crux to your own systems: show your newest climbs on your website or a screen in the gym, or light up climbs on an LED board. The [API documentation](/docs/api-documentation/intro.md) covers every endpoint and event.
@@ -24,7 +24,7 @@ Webhooks send a request to your server whenever something happens at your gym, l
 
 Every delivery is signed with its webhook's secret (the `X-Crux-Signature` header), so your server can check it came from Crux. Tap the **key icon** to copy a webhook's secret.
 
-If your gym's plan doesn't include webhooks, they're kept but get no events until the gym moves to Pro.
+If your gym's plan doesn't include webhooks, they're kept but get no events until the gym moves to Standard or Pro.
 
 ---
 

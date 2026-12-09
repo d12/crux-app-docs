@@ -6,8 +6,8 @@ sidebar_position: 2
 
 Crux offers commercial gyms a **free tier** and **two paid plans**:
 - **Free tier** – A limited version of Crux that climbers can use without the gym's involvement.
-- **Standard** – The complete Crux experience for your climbers and staff, with unlimited walls.
-- **Pro** – Everything in Standard, plus staff roles, official gym-set climbs, competitions, competitive teams, hold heatmaps, and the Crux API and webhooks.
+- **Standard** – The complete Crux experience for your climbers and staff, with unlimited walls and the Crux API and webhooks.
+- **Pro** – Everything in Standard, plus staff roles, official gym-set climbs, competitions, competitive teams and hold heatmaps.
 
 Both paid plans are priced **per gym**, with **unlimited walls, climbers and climbs**. Every new gym starts with a **free 14-day trial of Pro**, no card needed. See [Billing and Pricing](/docs/documentation-for-gym-staff/about-crux/billing-and-pricing.md) for prices.
 
@@ -46,7 +46,7 @@ Below is a comparison of what each plan offers:
 | [Post official gym-set climbs](/docs/documentation-for-gym-staff/about-crux/optional-feature-gym-set-climbs.md) | ❌ | ❌ | ✅ |
 | [Run competitions](/docs/documentation-for-gym-staff/competitions/running-a-competition.md) | ❌ | ❌ | ✅ |
 | [Run competitive teams](https://www.cruxapp.ca/en/teams): calendar, team news, messaging with parents always included, training assignments, mock comps and dues | ❌ | ❌ | ✅ |
-| [Crux API and gym webhooks](/docs/documentation-for-gym-staff/managing-your-gym-on-crux/webhooks-api-and-led-boards.md) | ❌ | ❌ | ✅ |
+| [Crux API and gym webhooks](/docs/documentation-for-gym-staff/managing-your-gym-on-crux/webhooks-api-and-led-boards.md) | ❌ | ✅ | ✅ |
 
 Standard and Pro also come with [gym analytics](/docs/documentation-for-gym-staff/managing-your-gym-on-crux/gym-analytics.md), [posters and social media images](/docs/documentation-for-gym-staff/managing-your-gym-on-crux/posters-and-social-media.md) for your gym, [imports from Stōkt and Retroflash](/docs/documentation-for-gym-staff/managing-your-gym-on-crux/importing-from-another-app.md), and control over how climbs look in your gym.
 
