@@ -4,7 +4,7 @@ sidebar_position: 20
 
 # Download Your Gym's Data
 
-Your gym's data on Crux belongs to your gym. Your gym's **admins** can download a copy of it at any time, for free, on any plan (including the free plan), as a zip file.
+Your gym's data on Crux belongs to your gym. While your gym is on a **trial or a paid plan**, its **admins** can download a copy of it at any time, for free, as a zip file.
 
 ## How to download your gym's data
 
