@@ -24,7 +24,7 @@ Every commercial gym gets a **free 14-day trial of Crux Pro**, with every featur
 4. Your trial starts, and you're the gym's first **admin**.
 
 :::tip
-Moving from **Stōkt** or **Retroflash**? Answer **"Are you moving from another app?"** on the start page and Crux copies your walls and climbs for you. You can also do it later from your settings: see [Importing from Another App](/docs/documentation-for-gym-staff/managing-your-gym-on-crux/importing-from-another-app.md).
+Moving from **Retroflash**? Answer **"Are you moving from another app?"** on the start page and Crux copies your walls and climbs for you. You can also do it later from your settings: see [Importing from Another App](/docs/documentation-for-gym-staff/managing-your-gym-on-crux/importing-from-another-app.md).
 :::
 
 During the trial, your gym page shows a **setup checklist** with the days left in your trial:

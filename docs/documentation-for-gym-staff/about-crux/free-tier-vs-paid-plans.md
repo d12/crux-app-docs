@@ -48,7 +48,7 @@ Below is a comparison of what each plan offers:
 | [Run competitive teams](https://www.cruxapp.ca/en/teams): calendar, team news, messaging with parents always included, training assignments, mock comps and dues | ❌ | ❌ | ✅ |
 | [Crux API and gym webhooks](/docs/documentation-for-gym-staff/managing-your-gym-on-crux/webhooks-api-and-led-boards.md) | ❌ | ✅ | ✅ |
 
-Standard and Pro also come with [gym analytics](/docs/documentation-for-gym-staff/managing-your-gym-on-crux/gym-analytics.md), [posters and social media images](/docs/documentation-for-gym-staff/managing-your-gym-on-crux/posters-and-social-media.md) for your gym, [imports from Stōkt and Retroflash](/docs/documentation-for-gym-staff/managing-your-gym-on-crux/importing-from-another-app.md), and control over how climbs look in your gym.
+Standard and Pro also come with [gym analytics](/docs/documentation-for-gym-staff/managing-your-gym-on-crux/gym-analytics.md), [posters and social media images](/docs/documentation-for-gym-staff/managing-your-gym-on-crux/posters-and-social-media.md) for your gym, [imports from Retroflash](/docs/documentation-for-gym-staff/managing-your-gym-on-crux/importing-from-another-app.md), and control over how climbs look in your gym.
 
 **Competitive teams** is included in Pro at no extra cost to the gym, and athletes, parents and coaches use the app free. Collecting team dues online carries a small additional fee per payment. We set each team up with you: [get in touch](https://www.cruxapp.ca/en/teams#get-in-touch) and we'll switch it on for your gym.
 

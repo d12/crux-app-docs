@@ -4,11 +4,11 @@ sidebar_position: 8
 
 # Importing from Another App
 
-Moving to Crux from **Stōkt** or **Retroflash**? Crux can copy a wall and its climbs into your gym, so your climbers have something to climb on day one.
+Moving to Crux from **Retroflash**? Crux can copy a wall and its climbs into your gym, so your climbers have something to climb on day one.
 
-To start, go to **Gym Settings → "Import from another app"** (under **Walls**) and pick the app you're moving from:
-- **Stōkt** – Spray and board walls
-- **Retroflash** – System and home walls
+To start, go to **Gym Settings → "Import from another app"** (under **Walls**) and pick **Retroflash** (system and home walls).
+
+Using another app? You can set up your walls in a few minutes by photographing them: Crux finds the holds for you. See [Getting your gym started with Crux](/docs/documentation-for-gym-staff/getting-your-gym-started-with-crux.md).
 
 You can also choose **"Are you moving from another app?"** when you [start your trial](/docs/documentation-for-gym-staff/getting-your-gym-started-with-crux.md#starting-your-free-trial).
 
