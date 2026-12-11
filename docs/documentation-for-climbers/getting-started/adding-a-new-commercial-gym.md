@@ -25,7 +25,7 @@ Try searching again with:
 Once a gym is on Crux, anyone can use it: it's run by its climbers, who add its walls and post climbs (see [Free Gyms Are Run by Their Climbers](/docs/documentation-for-gym-staff/about-crux/free-tier-vs-paid-plans.md#free-gyms-are-run-by-their-climbers)). It's on the **free tier**, which is free for everyone.
 
 :::info
-Work at the gym? Once it's added, claim it from its page to manage it on Crux and start a free 14-day trial of Crux Pro. See [Getting Your Gym Started with Crux](/docs/documentation-for-gym-staff/getting-your-gym-started-with-crux.md).
+Work at the gym? Once it's added, claim it from its page and tell us your role there. Once we've checked, you'll manage it on Crux and your free 14-day trial of Crux Pro starts. See [Getting Your Gym Started with Crux](/docs/documentation-for-gym-staff/getting-your-gym-started-with-crux.md).
 :::
 
 Climbing on your own wall at home? You can add it yourself right away: see [Adding a New Homewall](/docs/documentation-for-climbers/getting-started/adding-a-new-homewall.md).

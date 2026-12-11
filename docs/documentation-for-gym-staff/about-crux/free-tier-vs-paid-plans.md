@@ -72,4 +72,4 @@ A gym on the free tier has no staff on Crux. Its climbers look after it together
 - Anyone can post climbs, and people can remove only their own.
 - Nobody can change the gym's name, description, location, banner or logo, or remove other people's climbs or comments. Anyone can tap **"Report a problem"** on the gym's page to tell the Crux team about vandalism.
 
-Admins and staff the gym had keep their place but have no extra rights while it's free. To run the gym again, **claim it** from the bottom of its page (which starts a free trial when the gym hasn't had one) or choose a paid plan: its admins' rights come back.
+Admins and staff the gym had keep their place but have no extra rights while it's free. To run the gym again, **claim it** from the bottom of its page and tell us your role there (once we've checked, it starts a free trial when the gym hasn't had one) or choose a paid plan: its admins' rights come back.

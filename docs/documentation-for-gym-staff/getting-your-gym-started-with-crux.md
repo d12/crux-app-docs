@@ -19,9 +19,9 @@ Every commercial gym gets a **free 14-day trial of Crux Pro**, with every featur
 1. Go to [https://www.cruxapp.ca/app/start](https://www.cruxapp.ca/app/start) (or tap **"Start free trial"** on [cruxapp.ca](https://www.cruxapp.ca)).
 2. **Sign in** with Google or Apple.
 3. **"Is your gym already on Crux?"** Search for your gym:
-   - Crux already lists most climbing gyms. When you find yours, tap **"Claim"**. Any climbers and climbs already there stay as they are.
+   - Crux already lists most climbing gyms. When you find yours, tap **"Claim"** and tell us your role at the gym (and your work email, if you have one). Any climbers and climbs already there stay as they are.
    - If you can't find it, tap **"Ask us to add it"** and tell us about it. We'll check it and email you within 24 hours; once it's on Crux, come back and claim it.
-4. Your trial starts, and you're the gym's first **admin**.
+4. We check your claim and email you, usually within a day. Then your trial starts, and you're the gym's **admin**. If we need anything else, we'll ask by email.
 
 :::tip
 Moving from **Retroflash**? Answer **"Are you moving from another app?"** on the start page and Crux copies your walls and climbs for you. You can also do it later from your settings: see [Importing from Another App](/docs/documentation-for-gym-staff/managing-your-gym-on-crux/importing-from-another-app.md).
