@@ -61,12 +61,10 @@ The **Staff members** section lets you **add or remove staff members** from your
 
 What staff can do depends on your plan:
 
-**Pro:** give each staff member a **role**:
+**Standard and Pro:** give each staff member a **role**:
 - **Admin** – Everything, including settings, billing and staff.
 - **Staff** – Walls, spray-wall climbs, unsetting and moderation. No settings, billing or staff.
-- **Setter** – Creates and manages [official climbs](/docs/documentation-for-gym-staff/about-crux/optional-feature-gym-set-climbs.md).
-
-**Standard:** every staff member is an **admin**.
+- **Setter** – Creates and manages [official climbs](/docs/documentation-for-gym-staff/about-crux/optional-feature-gym-set-climbs.md) (official climbs are part of Pro).
 
 **Older plans:** staff can manage climbs and moderate content; tick **"Admin"** to also give them the gym settings.
 

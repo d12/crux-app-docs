@@ -53,7 +53,7 @@ Once your gym is set up, you can start **adding staff**:
 2. Select **"Staff members"**.
 3. Tap **"Add a staff member"** and search for their name.
 
-On **Pro**, give each staff member a **role** (Admin, Staff or Setter). On **Standard**, every staff member is an admin. See [Gym Settings and Staff Members](/docs/documentation-for-gym-staff/managing-your-gym-on-crux/gym-settings-and-staff-members.md#staff-members).
+Give each staff member a **role** (Admin, Staff or Setter). See [Gym Settings and Staff Members](/docs/documentation-for-gym-staff/managing-your-gym-on-crux/gym-settings-and-staff-members.md#staff-members).
 
 <img src="/img/manage-your-staff.png" alt="Managing your gym staff on the Crux Climbing App" class="screenshot" />
 

@@ -7,7 +7,7 @@ sidebar_position: 2
 Crux offers commercial gyms a **free tier** and **two paid plans**:
 - **Free tier** – A limited version of Crux that climbers can use without the gym's involvement.
 - **Standard** – The complete Crux experience for your climbers and staff, with unlimited walls and the Crux API and webhooks.
-- **Pro** – Everything in Standard, plus staff roles, official gym-set climbs, competitions, competitive teams and hold heatmaps.
+- **Pro** – Everything in Standard, plus official gym-set climbs, competitions, competitive teams and hold heatmaps.
 
 Both paid plans are priced **per gym**, with **unlimited walls, climbers and climbs**. Every new gym starts with a **free 14-day trial of Pro**, no card needed. See [Billing and Pricing](/docs/documentation-for-gym-staff/about-crux/billing-and-pricing.md) for prices.
 
@@ -42,7 +42,6 @@ Below is a comparison of what each plan offers:
 | Unlimited spray walls, plus climbs on photos of any wall | ❌ | ✅ | ✅ |
 | Free, unlimited wall resets | ✅ | ✅ | ✅ |
 | Send **push notifications** for sales, announcements, and events | ❌ | ✅ | ✅ |
-| Staff roles and gym settings | ❌ (run by its climbers) | Admins only | Admin, staff and setter |
 | [Post official gym-set climbs](/docs/documentation-for-gym-staff/about-crux/optional-feature-gym-set-climbs.md) | ❌ | ❌ | ✅ |
 | [Run competitions](/docs/documentation-for-gym-staff/competitions/running-a-competition.md) | ❌ | ❌ | ✅ |
 | [Run competitive teams](https://www.cruxapp.ca/en/teams): calendar, team news, messaging with parents always included, training assignments, mock comps and dues | ❌ | ❌ | ✅ |
