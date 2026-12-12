@@ -62,6 +62,16 @@ Each delivery is sent with these headers:
 | `User-Agent` | `Crux-Webhooks` |
 | `X-Crux-Delivery-Id` | The delivery's ID. The same ID is sent again if the delivery is retried. |
 | `X-Crux-Signature` | `t=<unix time>,v1=<signature>` (see below) |
+| `X-Crux-Test` | `true`, only on test deliveries (see below) |
+
+### Test deliveries
+
+To check your endpoint, send a test delivery with `POST /api/v1/webhook_registrations/:id/test`. It's signed, sent and retried like any other delivery, and shows in the registration's `recent_deliveries`, but its `event_type` is `webhook.test`, its `test` field is `true` and it has an `X-Crux-Test: true` header. Its `payload` is a small placeholder, not an event, so skip test deliveries in your event handling:
+
+```bash
+curl -X POST https://www.cruxapp.ca/api/v1/webhook_registrations/123/test \
+  -H "Authorization: Bearer $CRUX_API_KEY"
+```
 
 ## Verifying deliveries
 
