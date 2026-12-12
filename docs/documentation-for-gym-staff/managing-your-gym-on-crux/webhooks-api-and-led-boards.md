@@ -32,4 +32,6 @@ If your gym's plan doesn't include webhooks, they're kept but get no events unti
 
 If your wall has an LED board connected to Crux, turn on **"Enable LED board features"** on the Gym webhooks page. Climbers then see a **lightbulb button** on climbs that lights the climb up on the board.
 
+The climb that's lit up shows in a banner at the top of the climbs list. Swipe the banner right to go back through the climbs lit up earlier today (up to 20 from the last 24 hours), in case someone changed it before you got a look; swipe left to come back.
+
 On an [adjustable wall](/docs/documentation-for-climbers/homewall-specific-features/adustable-angle-walls.md), the climb lights up at the angle the climber is looking at, and Crux tells your board which angle it is (`active_climb_angle` in the API and webhooks). If a climber switches the climb to another angle and taps the lightbulb again, the board gets the climb at the new angle.
